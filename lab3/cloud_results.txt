@@ -1,0 +1,45 @@
+Press Q to stop or P to pause/resume: Transcription: you
+Latency: 1441.89 ms
+Audio status: input overflow
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.sandbox-prod1-ef1.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Audio status: input overflow
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Audio status: input overflow
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Audio status: input overflow
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Audio status: input overflow
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict
+Stop recording.
+Request error: 403 Client Error: Forbidden for url: https://49eaa5b5-3d28-46ae-8c1d-095c4de40802.deepnoteproject.com/predict

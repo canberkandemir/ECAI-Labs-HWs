@@ -1,0 +1,12 @@
+run_id,kernel,threads,tile_m,status,warmups,timed_samples,repetitions,latency_median_us,latency_min_us,latency_max_us,latency_variation
+20261105T170816,dense_scalar,1,0,pass,2,5,1,569864.016000,566504.633000,600087.147000,0.058931
+20261105T170816,dense_tiled_neon_openmp_TN8_T4,4,0,pass,2,5,1,81019.913000,75216.509000,94997.559000,0.244150
+20261105T170816,sparse_scalar,1,0,pass,2,5,1,97593.339000,96161.469000,98099.684000,0.019860
+20261105T170816,sparse_neon,1,0,TODO,2,0,0,,,,,
+20261105T170816,sparse_tiled_TM4,1,4,TODO,2,0,0,,,,,
+20261105T170816,sparse_openmp_T1,1,0,TODO,2,0,0,,,,,
+20261105T170816,sparse_openmp_T2,2,0,TODO,2,0,0,,,,,
+20261105T170816,sparse_openmp_T4,4,0,TODO,2,0,0,,,,,
+20261105T170816,sparse_openmp_tiled_neon_TM4_T1,1,4,TODO,2,0,0,,,,,
+20261105T170816,sparse_openmp_tiled_neon_TM4_T2,2,4,TODO,2,0,0,,,,,
+20261105T170816,sparse_openmp_tiled_neon_TM4_T4,4,4,TODO,2,0,0,,,,,

@@ -1,0 +1,32 @@
+SAMPLE,dense_scalar,1,571576.177999
+SAMPLE,dense_scalar,2,575430.765000
+SAMPLE,dense_scalar,3,574333.573000
+SAMPLE,dense_scalar,4,574124.613000
+SAMPLE,dense_scalar,5,573480.732000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,1,78182.026999
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,2,77977.141000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,3,79555.068000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,4,85478.002000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,5,86557.952000
+SAMPLE,sparse_scalar,1,99073.533001
+SAMPLE,sparse_scalar,2,99627.713000
+SAMPLE,sparse_scalar,3,99453.400000
+SAMPLE,sparse_scalar,4,99651.007999
+SAMPLE,sparse_scalar,5,98233.320999
+TODO: implement gemm_sparse_neon with four adjacent FP32 lanes
+TODO / unavailable: sparse_neon
+TODO: implement gemm_sparse_tiled and reuse weights across rows
+TODO / unavailable: sparse_tiled_TM4
+TODO: implement gemm_sparse_openmp.
+TODO / unavailable: sparse_openmp_T1
+TODO: implement gemm_sparse_openmp.
+TODO / unavailable: sparse_openmp_T2
+TODO: implement gemm_sparse_openmp.
+TODO / unavailable: sparse_openmp_T4
+TODO: implement tiled NEON sparse GEMM with OpenMP
+TODO / unavailable: sparse_openmp_tiled_neon_TM4_T1
+TODO: implement tiled NEON sparse GEMM with OpenMP
+TODO / unavailable: sparse_openmp_tiled_neon_TM4_T2
+TODO: implement tiled NEON sparse GEMM with OpenMP
+TODO / unavailable: sparse_openmp_tiled_neon_TM4_T4
+Latency results written to results_baseline_fixed.csv

@@ -1,0 +1,33 @@
+Head.Hello.
+Final transcription: Hello.
+Latency: 666 ms
+Good morning.
+Final transcription: Good morning.
+Latency: 219 ms
+YouMy.
+Final transcription: My.
+Latency: 612 ms
+I'm sorryI am.
+Final transcription: I am.
+Latency: 541 ms
+How are you?
+Final transcription: How are you?
+Latency: 197 ms
+Great.Great to run, whoGracira and humidity.
+Final transcription: Gracira and humidity.
+Latency: 1092 ms
+I will.I will like to know.I would like to know.
+Final transcription: I would like to know.
+Latency: 933 ms
+Temperature,
+Final transcription: Temperature,
+Latency: 787 ms
+And?
+Final transcription: And?
+Latency: 397 ms
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+You know,humility.
+Final transcription: humility.
+Latency: 563 ms
+MicTranscriber: input overflow

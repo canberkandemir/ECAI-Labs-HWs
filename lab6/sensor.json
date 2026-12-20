@@ -1,0 +1,13 @@
+{
+  "device_id": "0xf0b61e0bfe09",
+  "active": true,
+  "readings": [
+    22.4,
+    22.5,
+    22.7
+  ],
+  "metadata": {
+    "unit": "Celsius",
+    "floor": 2
+  }
+}

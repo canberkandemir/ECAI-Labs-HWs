@@ -1,0 +1,46 @@
+And then,Enable,Enable, cloud,
+Transcript: Enable, cloud,
+Intent: enable_cloud
+Confidence: 99.3%
+Cloud enabled: True
+Sampling interval: 2 seconds
+TheThe sable,The sable cloud.
+Transcript: The sable cloud.
+Intent: enable_cloud
+Confidence: 98.8%
+Cloud enabled: True
+Sampling interval: 2 seconds
+Yeah.Decrease,Decrease interval.
+Transcript: Decrease interval.
+Intent: decrease_interval
+Confidence: 97.8%
+Cloud enabled: True
+Sampling interval: 1 seconds
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+TheThe theThe disabled.The disabled cloud.
+Transcript: The disabled cloud.
+Intent: enable_cloud
+Confidence: 86.7%
+Cloud enabled: True
+Sampling interval: 1 seconds
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+He'sIncreaseIncrease interval.
+Transcript: Increase interval.
+Intent: increase_interval
+Confidence: 48.7%
+Cloud enabled: True
+Sampling interval: 2 seconds
+MicTranscriber: input overflow
+Police.MicTranscriber: input overflow
+Latham Miz.MicTranscriber: input overflow
+Play some music.
+Transcript: Play some music.
+Intent: unknown
+Confidence: 98.8%
+No action executed.
+Cloud enabled: True
+Sampling interval: 2 seconds
+MicTranscriber: input overflow
+MicTranscriber: input overflow

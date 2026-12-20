@@ -1,0 +1,78 @@
+[0;93m2026-12-19 20:54:52.877129851 [W:onnxruntime:MoonshineStreamingModel, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+Redis Connected: True
+
+[SIMULATED] Temperature: 25.0 C, Humidity: 18.3%, Interval: 2s, Cloud uploaded: False
+Expression 'paInvalidSampleRate' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 2048
+Expression 'PaAlsaStreamComponent_InitialConfigure( &self->capture, inParams, self->primeBuffers, hwParamsCapture, &realSr )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 2718
+Expression 'PaAlsaStream_Configure( stream, inputParameters, outputParameters, sampleRate, framesPerBuffer, &inputLatency, &outputLatency, &hostBufferSizeMode )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 2842
+MicTranscriber: device does not support 16000 Hz (Error opening InputStream: Invalid sample rate [PaErrorCode -9997]); falling back to 44100 Hz.
+
+[SIMULATED] Temperature: 26.0 C, Humidity: 16.7%, Interval: 2s, Cloud uploaded: False
+
+[SIMULATED] Temperature: 25.8 C, Humidity: 16.1%, Interval: 2s, Cloud uploaded: False
+
+[SIMULATED] Temperature: 24.0 C, Humidity: 16.7%, Interval: 2s, Cloud uploaded: False
+Start it.Start sendingStart sending measurementsStart sending measurements to close
+[SIMULATED] Temperature: 24.2 C, Humidity: 18.0%, Interval: 2s, Cloud uploaded: False
+Start sending measurements to collide startStart sending measurements to class storage.
+Transcript: Start sending measurements to class storage.
+Intent: enable_cloud
+Confidence: 99.8%
+Cloud enabled: True
+Sampling interval: 2 seconds
+
+[SIMULATED] Temperature: 25.3 C, Humidity: 15.3%, Interval: 2s, Cloud uploaded: True
+
+[SIMULATED] Temperature: 24.0 C, Humidity: 16.7%, Interval: 2s, Cloud uploaded: True
+Start.Start sendingMicTranscriber: input overflow
+Start sending measureStart sending measurements
+[SIMULATED] Temperature: 25.9 C, Humidity: 15.2%, Interval: 2s, Cloud uploaded: True
+Start sending measurements to close theStart sending measurements to Cloud Storage.
+Transcript: Start sending measurements to Cloud Storage.
+Intent: enable_cloud
+Confidence: 99.8%
+Cloud enabled: True
+Sampling interval: 2 seconds
+
+[SIMULATED] Temperature: 25.1 C, Humidity: 17.4%, Interval: 2s, Cloud uploaded: True
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.3 C, Humidity: 15.8%, Interval: 2s, Cloud uploaded: True
+KeepingKeep all,MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.2 C, Humidity: 17.1%, Interval: 2s, Cloud uploaded: True
+Keep all measure.Keep all measurements off-MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.2 C, Humidity: 17.3%, Interval: 2s, Cloud uploaded: True
+Keep all measurements offline.
+Transcript: Keep all measurements offline.
+Intent: disable_cloud
+Confidence: 99.0%
+Cloud enabled: False
+Sampling interval: 2 seconds
+MicTranscriber: input overflow
+Keeping.MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.2 C, Humidity: 15.8%, Interval: 2s, Cloud uploaded: False
+Keep all magic.MicTranscriber: input overflow
+Keep all measurements of,MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.9 C, Humidity: 16.6%, Interval: 2s, Cloud uploaded: False
+Keep all measurements offline.
+Transcript: Keep all measurements offline.
+Intent: disable_cloud
+Confidence: 99.0%
+Cloud enabled: False
+Sampling interval: 2 seconds
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.2 C, Humidity: 17.2%, Interval: 2s, Cloud uploaded: False
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.6 C, Humidity: 15.3%, Interval: 2s, Cloud uploaded: False
+MicTranscriber: input overflow
+MicTranscriber: input overflow

@@ -1,0 +1,241 @@
+OFFLINE MODE: No Redis connection
+
+[SIMULATED] Temperature: 24.4 C, Humidity: 19.2%, Interval: 2s, Cloud uploaded: False
+
+[SIMULATED] Temperature: 24.3 C, Humidity: 18.1%, Interval: 2s, Cloud uploaded: False
+And I know.
+[SIMULATED] Temperature: 25.7 C, Humidity: 16.0%, Interval: 2s, Cloud uploaded: False
+enabled cloudEnable cloud.
+Transcript: Enable cloud.
+Intent: enable_cloud
+Confidence: 99.3%
+Cloud enabled: True
+Sampling interval: 2 seconds
+
+[SIMULATED] Temperature: 24.2 C, Humidity: 18.7%, Interval: 2s, Cloud uploaded: False
+
+[SIMULATED] Temperature: 25.3 C, Humidity: 15.0%, Interval: 2s, Cloud uploaded: False
+You.IncreaseIncrease in carries,
+[SIMULATED] Temperature: 25.5 C, Humidity: 16.6%, Interval: 2s, Cloud uploaded: False
+Increase in carol,
+Transcript: Increase in carol,
+Intent: decrease_interval
+Confidence: 92.1%
+Cloud enabled: True
+Sampling interval: 1 seconds
+
+[SIMULATED] Temperature: 24.5 C, Humidity: 16.7%, Interval: 1s, Cloud uploaded: False
+
+[SIMULATED] Temperature: 24.0 C, Humidity: 16.7%, Interval: 1s, Cloud uploaded: False
+You.
+[SIMULATED] Temperature: 25.0 C, Humidity: 17.1%, Interval: 1s, Cloud uploaded: False
+Decrease
+[SIMULATED] Temperature: 24.1 C, Humidity: 19.3%, Interval: 1s, Cloud uploaded: False
+Decrease in time.Decrease in terrible.
+Transcript: Decrease in terrible.
+Intent: decrease_interval
+Confidence: 80.5%
+Cloud enabled: True
+Sampling interval: 1 seconds
+
+[SIMULATED] Temperature: 24.3 C, Humidity: 19.6%, Interval: 1s, Cloud uploaded: False
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.3 C, Humidity: 16.7%, Interval: 1s, Cloud uploaded: False
+
+[SIMULATED] Temperature: 25.8 C, Humidity: 15.8%, Interval: 1s, Cloud uploaded: False
+You
+[SIMULATED] Temperature: 25.1 C, Humidity: 16.8%, Interval: 1s, Cloud uploaded: False
+The same.
+[SIMULATED] Temperature: 25.9 C, Humidity: 16.1%, Interval: 1s, Cloud uploaded: False
+Disabled, cloud,MicTranscriber: input overflow
+
+Transcript: Disabled, cloud,
+Intent: enable_cloud
+Confidence: 64.7%
+Cloud enabled: True
+Sampling interval: 1 seconds
+
+[SIMULATED] Temperature: 25.3 C, Humidity: 18.4%, Interval: 1s, Cloud uploaded: False
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.6 C, Humidity: 19.1%, Interval: 1s, Cloud uploaded: False
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.8 C, Humidity: 16.5%, Interval: 1s, Cloud uploaded: False
+The favoriteThe fable club
+[SIMULATED] Temperature: 25.3 C, Humidity: 17.1%, Interval: 1s, Cloud uploaded: False
+The fable clout.
+Transcript: The fable clout.
+Intent: unknown
+Confidence: 98.7%
+No action executed.
+Cloud enabled: True
+Sampling interval: 1 seconds
+
+[SIMULATED] Temperature: 25.4 C, Humidity: 15.5%, Interval: 1s, Cloud uploaded: False
+
+[SIMULATED] Temperature: 24.5 C, Humidity: 15.3%, Interval: 1s, Cloud uploaded: False
+A lay-
+[SIMULATED] Temperature: 24.6 C, Humidity: 16.8%, Interval: 1s, Cloud uploaded: False
+Lay some music.
+[SIMULATED] Temperature: 24.0 C, Humidity: 18.6%, Interval: 1s, Cloud uploaded: False
+
+Transcript: Lay some music.
+Intent: unknown
+Confidence: 89.7%
+No action executed.
+Cloud enabled: True
+Sampling interval: 1 seconds
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.1 C, Humidity: 20.0%, Interval: 1s, Cloud uploaded: False
+Play,MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.3 C, Humidity: 16.4%, Interval: 1s, Cloud uploaded: False
+Play some.
+[SIMULATED] Temperature: 24.9 C, Humidity: 15.2%, Interval: 1s, Cloud uploaded: False
+Play some music.
+Transcript: Play some music.
+Intent: unknown
+Confidence: 98.8%
+No action executed.
+Cloud enabled: True
+Sampling interval: 1 seconds
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.7 C, Humidity: 17.7%, Interval: 1s, Cloud uploaded: False
+MicTranscriber: input overflow
+[SIMULATED] Temperature: 25.8 C, Humidity: 17.8%, Interval: 1s, Cloud uploaded: False
+
+Play,
+Transcript: Play,
+Intent: unknown
+Confidence: 98.9%
+No action executed.
+Cloud enabled: True
+Sampling interval: 1 seconds
+
+[SIMULATED] Temperature: 24.9 C, Humidity: 19.2%, Interval: 1s, Cloud uploaded: False
+Thumbs up.MicTranscriber: input overflow
+thumb
+Transcript: thumb
+Intent: enable_cloud
+Confidence: 84.8%
+Cloud enabled: True
+Sampling interval: 1 seconds
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.0 C, Humidity: 17.8%, Interval: 1s, Cloud uploaded: False
+Meal,MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.9 C, Humidity: 19.2%, Interval: 1s, Cloud uploaded: False
+Milwaukee,
+Transcript: Milwaukee,
+Intent: enable_cloud
+Confidence: 86.7%
+Cloud enabled: True
+Sampling interval: 1 seconds
+MicTranscriber: input overflow
+But,
+[SIMULATED] Temperature: 24.4 C, Humidity: 18.7%, Interval: 1s, Cloud uploaded: False
+Play some music.MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.2 C, Humidity: 17.8%, Interval: 1s, Cloud uploaded: False
+MicTranscriber: input overflow
+
+Transcript: Play some music.
+Intent: unknown
+Confidence: 98.8%
+No action executed.
+Cloud enabled: True
+Sampling interval: 1 seconds
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.7 C, Humidity: 19.2%, Interval: 1s, Cloud uploaded: False
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.4 C, Humidity: 15.5%, Interval: 1s, Cloud uploaded: False
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 26.0 C, Humidity: 19.4%, Interval: 1s, Cloud uploaded: False
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.0 C, Humidity: 15.3%, Interval: 1s, Cloud uploaded: False
+OFFLINE MODE: No Redis connection
+
+[SIMULATED] Temperature: 24.1 C, Humidity: 16.5%, Interval: 2s, Cloud uploaded: False
+
+[SIMULATED] Temperature: 25.2 C, Humidity: 18.4%, Interval: 2s, Cloud uploaded: False
+Start theStart sanding
+[SIMULATED] Temperature: 25.6 C, Humidity: 17.7%, Interval: 2s, Cloud uploaded: False
+Start sending magic messagesStart sending measurements to the
+[SIMULATED] Temperature: 24.8 C, Humidity: 18.2%, Interval: 2s, Cloud uploaded: False
+Start sending measurements to class 3.Start sending measurements to class storage.
+Transcript: Start sending measurements to class storage.
+Intent: enable_cloud
+Confidence: 99.8%
+Cloud enabled: True
+Sampling interval: 2 seconds
+
+[SIMULATED] Temperature: 25.8 C, Humidity: 15.8%, Interval: 2s, Cloud uploaded: False
+So.StartStart sendingStart sending measure
+[SIMULATED] Temperature: 25.0 C, Humidity: 17.6%, Interval: 2s, Cloud uploaded: False
+Start sending measurementsStart sending measurements to cookStart sending measurements to cloud,
+[SIMULATED] Temperature: 25.7 C, Humidity: 17.8%, Interval: 2s, Cloud uploaded: False
+Start sending measurements to cloud storage.
+Transcript: Start sending measurements to cloud storage.
+Intent: enable_cloud
+Confidence: 99.8%
+Cloud enabled: True
+Sampling interval: 2 seconds
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.8 C, Humidity: 19.6%, Interval: 2s, Cloud uploaded: False
+MicTranscriber: input overflow
+Paper,MicTranscriber: input overflow
+Pake, measure,MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.9 C, Humidity: 17.2%, Interval: 2s, Cloud uploaded: False
+Take major months less thanTake major months less frequently.
+Transcript: Take major months less frequently.
+Intent: increase_interval
+Confidence: 97.9%
+Cloud enabled: True
+Sampling interval: 3 seconds
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.9 C, Humidity: 19.7%, Interval: 3s, Cloud uploaded: False
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+Keeping.MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.3 C, Humidity: 18.4%, Interval: 3s, Cloud uploaded: False
+Keep all magic.MicTranscriber: input overflow
+MicTranscriber: input overflowKeep all measurements of
+Keep all measurements offline.MicTranscriber: input overflow
+
+Transcript: Keep all measurements offline.
+Intent: disable_cloud
+Confidence: 99.0%
+Cloud enabled: False
+Sampling interval: 3 seconds
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 24.0 C, Humidity: 15.8%, Interval: 3s, Cloud uploaded: False
+You.MicTranscriber: input overflow
+Keep,Keep all mental health.MicTranscriber: input overflow
+
+[SIMULATED] Temperature: 25.4 C, Humidity: 15.7%, Interval: 3s, Cloud uploaded: False
+Keep all measurements,MicTranscriber: input overflow
+Keep all measurements offline.MicTranscriber: input overflow
+
+Transcript: Keep all measurements offline.

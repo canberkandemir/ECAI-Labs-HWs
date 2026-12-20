@@ -1,0 +1,47 @@
+SAMPLE,dense_scalar,1,0.000000
+SAMPLE,dense_scalar,1,625501.973000
+SAMPLE,dense_scalar,2,0.000000
+SAMPLE,dense_scalar,2,557130.864000
+SAMPLE,dense_scalar,3,0.000000
+SAMPLE,dense_scalar,3,581856.248999
+SAMPLE,dense_scalar,4,0.000000
+SAMPLE,dense_scalar,4,628292.830999
+SAMPLE,dense_scalar,5,0.000000
+SAMPLE,dense_scalar,5,564125.545000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,1,625501.973000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,1,95735.260000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,2,557130.864000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,2,97232.465000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,3,581856.248999
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,3,124493.506000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,4,628292.830999
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,4,88002.719001
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,5,564125.545000
+SAMPLE,dense_tiled_neon_openmp_TN8_T4,5,94720.123000
+SAMPLE,sparse_scalar,1,95735.260000
+SAMPLE,sparse_scalar,1,97193.836000
+SAMPLE,sparse_scalar,2,97232.465000
+SAMPLE,sparse_scalar,2,97308.946000
+SAMPLE,sparse_scalar,3,124493.506000
+SAMPLE,sparse_scalar,3,96857.117001
+SAMPLE,sparse_scalar,4,88002.719001
+SAMPLE,sparse_scalar,4,96563.435000
+SAMPLE,sparse_scalar,5,94720.123000
+SAMPLE,sparse_scalar,5,99855.250000
+TODO: implement gemm_sparse_neon with four adjacent FP32 lanes
+TODO / unavailable: sparse_neon
+TODO: implement gemm_sparse_tiled and reuse weights across rows
+TODO / unavailable: sparse_tiled_TM4
+TODO: implement gemm_sparse_openmp.
+TODO / unavailable: sparse_openmp_T1
+TODO: implement gemm_sparse_openmp.
+TODO / unavailable: sparse_openmp_T2
+TODO: implement gemm_sparse_openmp.
+TODO / unavailable: sparse_openmp_T4
+TODO: implement tiled NEON sparse GEMM with OpenMP
+TODO / unavailable: sparse_openmp_tiled_neon_TM4_T1
+TODO: implement tiled NEON sparse GEMM with OpenMP
+TODO / unavailable: sparse_openmp_tiled_neon_TM4_T2
+TODO: implement tiled NEON sparse GEMM with OpenMP
+TODO / unavailable: sparse_openmp_tiled_neon_TM4_T4
+Latency results written to results_baseline_std.csv

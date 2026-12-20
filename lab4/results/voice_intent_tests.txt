@@ -1,0 +1,131 @@
+SoThank you.MicTranscriber: input overflow
+
+Transcript: Thank you.
+Intent: unknown
+Confidence: 93.5%
+Hello
+Transcript: Hello
+Intent: unknown
+Confidence: 99.2%
+And IAnd a book club.And I booked a lot.
+Transcript: And I booked a lot.
+Intent: decrease_interval
+Confidence: 86.0%
+This isThis able,This able clout,
+Transcript: This able clout,
+Intent: unknown
+Confidence: 77.8%
+MicTranscriber: input overflow
+Now,La mono da.La monodamado.
+Transcript: La monodamado.
+Intent: unknown
+Confidence: 97.2%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+Please.Police on music.Play some music.
+Transcript: Play some music.
+Intent: unknown
+Confidence: 98.8%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+We are.MicTranscriber: input overflow
+We are here.
+Transcript: We are here.
+Intent: unknown
+Confidence: 99.0%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+And then,And law,And law, how are you?
+Transcript: And law, how are you?
+Intent: unknown
+Confidence: 99.9%
+Hello.Hello, how are you?MicTranscriber: input overflow
+MicTranscriber: input overflow
+
+Transcript: Hello, how are you?
+Intent: unknown
+Confidence: 99.8%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+out.MicTranscriber: input overflow
+
+Transcript: out.
+Intent: unknown
+Confidence: 72.4%
+And then,And they booked aAn able clout,
+Transcript: An able clout,
+Intent: decrease_interval
+Confidence: 54.9%
+MicTranscriber: input overflow
+That's the first.That's a look.
+Transcript: That's a look.
+Intent: unknown
+Confidence: 89.2%
+And A.and able to climbEnable cloud.
+Transcript: Enable cloud.
+Intent: enable_cloud
+Confidence: 99.3%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+You can't.Intent orIntent all the screen tint is intendedMicTranscriber: input overflow
+Intense or lusucine tantrister
+Transcript: Intense or lusucine tantrister
+Intent: decrease_interval
+Confidence: 65.7%
+And able,MicTranscriber: input overflow
+Enable cloud.
+Transcript: Enable cloud.
+Intent: enable_cloud
+Confidence: 99.3%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+You say it all that
+Transcript: You say it all that
+Intent: unknown
+Confidence: 62.8%
+TheThe SableThe Sable CloudDisable cloud.MicTranscriber: input overflow
+
+Transcript: Disable cloud.
+Intent: disable_cloud
+Confidence: 99.5%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+He said,Disabled cloud.Disable cloud.
+Transcript: Disable cloud.
+Intent: disable_cloud
+Confidence: 99.5%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+These are theDisable,MicTranscriber: input overflow
+Disable cloud.
+Transcript: Disable cloud.
+Intent: disable_cloud
+Confidence: 99.5%
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+MicTranscriber: input overflow
+Police.Place some music.MicTranscriber: input overflow
+Play some music.
+Transcript: Play some music.
+Intent: unknown
+Confidence: 98.8%
+MicTranscriber: input overflow
+ButMicTranscriber: input overflow
+Lay some.MicTranscriber: input overflow
+MicTranscriber: input overflow
+Play some music.MicTranscriber: input overflow
+
+Transcript: Play some music.
+Intent: unknown
+Confidence: 98.8%
+MicTranscriber: input overflow

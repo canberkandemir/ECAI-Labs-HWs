@@ -1,0 +1,100 @@
+Intent prediction
+-----------------
+Text:       Start sending measurements to cloud storage.
+Intent:     enable_cloud
+Confidence: 99.8%
+
+Inference time
+  Tokenization:     0.45 ms
+  Model inference:  32.52 ms
+  Full inference:   33.24 ms
+Intent prediction
+-----------------
+Text:       Can you keep the new readings on the device only?
+Intent:     disable_cloud
+Confidence: 99.6%
+
+Inference time
+  Tokenization:     0.39 ms
+  Model inference:  27.82 ms
+  Full inference:   28.45 ms
+Intent prediction
+-----------------
+Text:       Can you let the monitor wait one second more before measuring again?
+Intent:     increase_interval
+Confidence: 99.5%
+
+Inference time
+  Tokenization:     0.46 ms
+  Model inference:  43.98 ms
+  Full inference:   44.68 ms
+Intent prediction
+-----------------
+Text:       Decrease the wait between samples by one second, please.
+Intent:     decrease_interval
+Confidence: 98.8%
+
+Inference time
+  Tokenization:     0.57 ms
+  Model inference:  29.57 ms
+  Full inference:   30.39 ms
+Intent prediction
+-----------------
+Text:       Can you play some music?
+Intent:     unknown
+Confidence: 99.8%
+
+Inference time
+  Tokenization:     0.43 ms
+  Model inference:  39.73 ms
+  Full inference:   40.46 ms
+Intent prediction
+-----------------
+Text:       Please upload my sensor data.
+Intent:     enable_cloud
+Confidence: 97.5%
+
+Inference time
+  Tokenization:     0.35 ms
+  Model inference:  26.21 ms
+  Full inference:   26.81 ms
+Intent prediction
+-----------------
+Text:       Keep all measurements offline.
+Intent:     disable_cloud
+Confidence: 99.0%
+
+Inference time
+  Tokenization:     0.34 ms
+  Model inference:  19.02 ms
+  Full inference:   19.60 ms
+Intent prediction
+-----------------
+Text:       Take measurements less frequently.
+Intent:     increase_interval
+Confidence: 95.4%
+
+Inference time
+  Tokenization:     0.33 ms
+  Model inference:  15.78 ms
+  Full inference:   16.35 ms
+Intent prediction
+-----------------
+Text:       Collect readings more often.
+Intent:     decrease_interval
+Confidence: 77.6%
+
+Inference time
+  Tokenization:     0.32 ms
+  Model inference:  20.62 ms
+  Full inference:   21.18 ms
+Intent prediction
+-----------------
+Text:       What is the capital of Italy?
+Intent:     unknown
+Confidence: 99.5%
+
+Inference time
+  Tokenization:     0.37 ms
+  Model inference:  12.45 ms
+  Full inference:   13.06 ms
