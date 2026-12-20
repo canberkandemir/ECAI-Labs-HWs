@@ -1,5 +1,6 @@
 import argparse
 import json
+import os
 import time
 import uuid
 from datetime import datetime
@@ -16,9 +17,9 @@ from moonshine_voice import MicTranscriber, ModelArch
 from tokenizers import Tokenizer
 
 
-REDIS_HOST = "impulse-artisanal-magnetic-58409.db.redis.io"
-REDIS_PORT = 19677
-REDIS_USERNAME = "default"
+REDIS_HOST = os.getenv("REDIS_HOST", "impulse-artisanal-magnetic-58409.db.redis.io")
+REDIS_PORT = int(os.getenv("REDIS_PORT", "19677"))
+REDIS_USERNAME = os.getenv("REDIS_USERNAME", "default")
 
 MIN_INTERVAL = 1.0
 MAX_INTERVAL = 5.0
@@ -165,7 +166,7 @@ def main():
     print(f"Threshold: {args.threshold}")
     print(f"Sampling interval: {sampling_interval:.1f} s")
 
-    password = getpass("Redis password: ").strip()
+    password = os.getenv("REDIS_PASSWORD") or getpass("Redis password: ")
 
     redis_client = redis.Redis(
         host=REDIS_HOST,
@@ -216,10 +217,11 @@ def main():
     sensor = None
 
     try:
-        print("Redis connection:", redis_client.ping())
+        try:
+            print("Redis connection:", redis_client.ping())
+        except redis.RedisError as error:
+            print(f"Redis unavailable: {error}. Will retry on upload.")
         print("MAC address:", mac_address)
-
-        sensor = adafruit_dht.DHT11(D4)
 
         mic.load()
 
@@ -230,6 +232,8 @@ def main():
             try:
                 while True:
                     try:
+                        if sensor is None:
+                            sensor = adafruit_dht.DHT11(D4)
                         temperature = sensor.temperature
                         humidity = sensor.humidity
 
@@ -271,6 +275,10 @@ def main():
 
                     except RuntimeError as error:
                         print(f"Sensor reading error: {error}")
+                        # Release GPIO4 before creating a fresh sensor next cycle.
+                        if sensor is not None:
+                            sensor.exit()
+                            sensor = None
 
                     except redis.RedisError as error:
                         print(f"Redis error: {error}")
