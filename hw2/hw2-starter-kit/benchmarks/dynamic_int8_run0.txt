@@ -1,0 +1,38 @@
+ONNX Runtime profile
+--------------------
+Text:       Start sending measurements to cloud storage.
+Model:      results/gatekeeper_dynamic_int8.onnx
+Intent:     supported
+Inferences: 100
+Trace:      /home/ecai/workdir/hw2/hw2-starter-kit/intent_inference_2026-12-20_16-23-40_420.json
+
+Model and inference summary
+  ONNX file size:       9,573,905 bytes (9.13 MiB)
+  Inference median:     0.983 ms
+  Inference std (pop.): 1.369 ms
+  ORT CPU arena held:   1,068,623 bytes (1.02 MiB, trace maximum)
+
+Per-node metrics (ORT node events; slowest median first)
+Node                                                                                                 Operator                 Provider                   Calls   Median (ms)    Std (ms)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+/conv1d/Conv                                                                                         FusedConv                CPUExecutionProvider         100        0.0640      0.0146
+/proj/MatMul_quant                                                                                   MatMulInteger            CPUExecutionProvider         100        0.0530      0.5918
+/Where                                                                                               Where                    CPUExecutionProvider         100        0.0415      0.0073
+/classifier/classifier.0/Gemm_MatMul_quant                                                           DynamicQuantizeMatMul    CPUExecutionProvider         100        0.0380      0.3706
+/embedding/Gather                                                                                    Gather                   CPUExecutionProvider         100        0.0340      0.0192
+/classifier/classifier.3/Gemm_MatMul_quant                                                           DynamicQuantizeMatMul    CPUExecutionProvider         100        0.0310      0.0051
+/proj/MatMul_quant_output_scale_mul                                                                  Mul                      CPUExecutionProvider         100        0.0290      0.0047
+/Transpose                                                                                           Transpose                CPUExecutionProvider         100        0.0290      0.0127
+/Mul                                                                                                 Mul                      CPUExecutionProvider         100        0.0280      0.0378
+/ReduceSum_1                                                                                         ReduceSum                CPUExecutionProvider         100        0.0280      0.0171
+/proj/Add                                                                                            Add                      CPUExecutionProvider         100        0.0270      0.0076
+/Concat                                                                                              Concat                   CPUExecutionProvider         100        0.0270      0.0046
+/ReduceMax                                                                                           ReduceMax                CPUExecutionProvider         100        0.0250      0.0031
+/Equal                                                                                               Equal                    CPUExecutionProvider         100        0.0240      0.0039
+/proj/MatMul_output_0_output_quantized_cast                                                          Cast                     CPUExecutionProvider         100        0.0230      0.2633
+/Unsqueeze                                                                                           Unsqueeze                CPUExecutionProvider         100        0.0230      0.0034
+/Div                                                                                                 Div                      CPUExecutionProvider         100        0.0230      0.0577
+/ReduceSum                                                                                           ReduceSum                CPUExecutionProvider         100        0.0220      0.0236
+/Clip                                                                                                Clip                     CPUExecutionProvider         100        0.0220      0.0042
+/classifier/classifier.1/Relu                                                                        Relu                     CPUExecutionProvider         100        0.0210      0.0071
+/Cast                                                                                                Cast                     CPUExecutionProvider         100        0.0200      0.0142
