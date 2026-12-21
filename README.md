@@ -18,9 +18,9 @@ Efficient Computing for AI course at Politecnico di Torino.
 
 | Homework | Topic | Status |
 |---|---|---|
-| HW1 | Sparse GEMM Optimization | Completed |
-| HW2 | Efficient AI Inference | In progress |
-| HW3 | Edge-to-Cloud IoT System | Planned |
+| [HW1](./hw1) | Sparse GEMM | Completed |
+| [HW2](./hw2) | Voice-Controlled IoT Sensing System with Staged Edge AI | Completed |
+| [HW3](./hw3) | Cloud-Connected IoT Monitoring & Remote Control System | Completed |
 
 ## Technologies
 
@@ -38,3 +38,4 @@ https://valentinopeluso.github.io/ECAI27/
 ## Author
 
 Canberk Kandemir — Politecnico di Torino
+
