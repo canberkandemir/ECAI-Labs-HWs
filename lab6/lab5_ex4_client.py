@@ -2,6 +2,12 @@ import requests
 
 BASE_URL = "https://eea989ca-000e-404a-9cee-6758fa77672f.deepnoteproject.com"
 
+response = requests.get(f"{BASE_URL}/status", timeout=30)
+
+if response.status_code != 200 or response.json().get("status") != "online":
+    print("Server is not available")
+    raise SystemExit(1)
+
 response = requests.post(
     f"{BASE_URL}/sensors",
     json={"mac_address": "0x020000364106"},
